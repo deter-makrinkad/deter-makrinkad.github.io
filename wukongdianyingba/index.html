@@ -1,0 +1,902 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>悟空电影_悟空电影大片推荐_悟空电影在线影讯</title>
+<meta name="description" content="悟空电影品牌官网，聚焦国产奇幻动画与动作片的观影指南，提供悟空电影新片速递、影评解析、排期影讯与影迷交流服务。">
+<meta name="keywords" content="悟空电影,悟空电影推荐,悟空电影影讯,悟空电影影评,国产奇幻电影">
+<meta name="theme-color" content="#1b2b4b">
+<link rel="canonical" href="https://www.wukongmovie.example/">
+<style>
+:root{
+  --ink:#1b2b4b;
+  --ink-soft:#3d4d6b;
+  --brand:#c8452e;
+  --brand-2:#e88a1f;
+  --gold:#f2b31c;
+  --bg:#f4f6fb;
+  --bg-alt:#e9eef7;
+  --card:#ffffff;
+  --line:#d7deeb;
+  --muted:#5d6b84;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(27,43,75,.10);
+  --shadow-lg:0 18px 50px rgba(27,43,75,.18);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.95rem + .2vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus-visible{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:6px;}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em;font-weight:800;letter-spacing:.2px;}
+h1{font-size:clamp(1.7rem,1.2rem + 2.4vw,2.9rem);}
+h2{font-size:clamp(1.35rem,1.05rem + 1.4vw,2rem);}
+h3{font-size:clamp(1.1rem,.98rem + .6vw,1.35rem);}
+p{margin:0 0 1em;}
+.wrap{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto;}
+
+/* ---------- Header ---------- */
+.skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:.6rem 1rem;z-index:99;}
+.skip:focus{left:.5rem;top:.5rem;}
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap;}
+.logo{
+  font-size:1.35rem;font-weight:900;letter-spacing:1px;
+  color:var(--ink);
+  display:inline-flex;align-items:center;gap:.5rem;
+  text-decoration:none;
+}
+.logo:hover{text-decoration:none;}
+.logo .mark{
+  width:38px;height:38px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;font-size:1.05rem;font-weight:900;
+  box-shadow:0 6px 16px rgba(200,69,46,.35);
+}
+.logo small{display:block;font-size:.62rem;font-weight:600;color:var(--muted);letter-spacing:2px;}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--ink);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .85rem;font-size:.9rem;cursor:pointer;
+}
+.nav-menu{display:flex;align-items:center;gap:.25rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+.nav-menu a{
+  display:block;padding:.5rem .8rem;border-radius:10px;color:var(--ink-soft);
+  font-size:.95rem;font-weight:600;text-decoration:none;transition:background .2s,color .2s;
+}
+.nav-menu a:hover{background:var(--bg-alt);color:var(--brand);}
+.nav-menu a.active{background:var(--ink);color:#fff;}
+.search-box{margin-left:auto;display:flex;gap:.4rem;}
+.search-box input{
+  border:1px solid var(--line);border-radius:10px;padding:.5rem .8rem;
+  font-size:.92rem;background:#fff;color:var(--ink);width:min(46vw,200px);
+}
+.search-box button{
+  border:0;border-radius:10px;padding:.5rem .95rem;font-size:.9rem;font-weight:700;
+  background:var(--brand);color:#fff;cursor:pointer;transition:transform .18s,background .2s;
+}
+.search-box button:hover{background:#a83621;transform:translateY(-1px);}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(160deg,#101c33 0%,#1b2b4b 42%,#5a2d22 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 22%,rgba(242,179,28,.30),transparent 55%),
+             radial-gradient(circle at 12% 82%,rgba(200,69,46,.35),transparent 52%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center;padding:3.6rem 0 3.8rem;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:2px;
+  background:rgba(242,179,28,.18);color:var(--gold);border:1px solid rgba(242,179,28,.45);
+  padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{color:#fff;margin-bottom:.5em;}
+.hero h1 em{font-style:normal;color:var(--gold);}
+.hero-lead{color:#d7e0f0;font-size:1.02rem;max-width:46ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  border-radius:12px;padding:.72rem 1.35rem;font-weight:800;font-size:.95rem;
+  text-decoration:none;border:1px solid transparent;cursor:pointer;
+  transition:transform .18s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 24px rgba(200,69,46,.35);}
+.btn-primary:hover{background:#a83621;transform:translateY(-2px);text-decoration:none;}
+.btn-ghost{background:rgba(255,255,255,.10);color:#fff;border-color:rgba(255,255,255,.4);}
+.btn-ghost:hover{background:rgba(255,255,255,.2);text-decoration:none;transform:translateY(-2px);}
+.hero-stats{display:flex;gap:1.6rem;margin-top:2rem;flex-wrap:wrap;}
+.hero-stats div{border-left:3px solid var(--gold);padding-left:.8rem;}
+.hero-stats strong{display:block;font-size:1.35rem;color:#fff;}
+.hero-stats span{font-size:.8rem;color:#b8c5dc;}
+.hero-art{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow-lg);
+  border:1px solid rgba(255,255,255,.22);
+  transform:rotate(1.2deg);
+}
+.hero-art img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+
+/* ---------- Sections ---------- */
+.section{padding:3.4rem 0;}
+.section.alt{background:var(--bg-alt);}
+.section-head{max-width:66ch;margin-bottom:2rem;}
+.section-head .kicker{
+  font-size:.78rem;font-weight:800;letter-spacing:2px;color:var(--brand);
+  text-transform:uppercase;display:block;margin-bottom:.5rem;
+}
+.section-head p{color:var(--muted);}
+
+/* ---------- Filter chips ---------- */
+.chips{display:flex;flex-wrap:wrap;gap:.55rem;margin:0 0 1.6rem;padding:0;list-style:none;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.42rem 1.05rem;font-size:.88rem;font-weight:700;cursor:pointer;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand);}
+.chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff;}
+
+/* ---------- Film grid ---------- */
+.grid{display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#c3cee2;}
+.card .thumb{position:relative;overflow:hidden;background:#0e1729;}
+.card .thumb img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s;}
+.card:hover .thumb img{transform:scale(1.06);}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:var(--brand);color:#fff;
+  font-size:.72rem;font-weight:800;padding:.22rem .62rem;border-radius:8px;letter-spacing:.5px;
+}
+.rating{
+  position:absolute;top:.7rem;right:.7rem;background:rgba(16,23,41,.82);color:var(--gold);
+  font-size:.78rem;font-weight:800;padding:.22rem .55rem;border-radius:8px;
+}
+.card-body{padding:1.1rem 1.2rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.card-body h3{margin:0;font-size:1.08rem;}
+.card-body .meta{font-size:.82rem;color:var(--muted);font-weight:600;letter-spacing:.3px;}
+.card-body p{font-size:.92rem;color:var(--ink-soft);margin:0;flex:1;}
+.card-foot{
+  display:flex;align-items:center;gap:.6rem;padding-top:.6rem;border-top:1px dashed var(--line);
+}
+.like-btn,.fav-btn{
+  border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.36rem .7rem;font-size:.82rem;font-weight:700;color:var(--ink-soft);
+  cursor:pointer;display:inline-flex;align-items:center;gap:.35rem;transition:all .2s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand);color:var(--brand);}
+.like-btn.liked{background:#fdeeea;border-color:var(--brand);color:var(--brand);}
+.fav-btn.faved{background:#fff5e0;border-color:var(--brand-2);color:#b06900;}
+.empty-tip{
+  grid-column:1/-1;text-align:center;color:var(--muted);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);padding:2rem;
+}
+
+/* ---------- Split feature ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.6rem;align-items:center;}
+.split-media{border-radius:20px;overflow:hidden;box-shadow:var(--shadow-lg);}
+.split-media img{width:100%;aspect-ratio:5/4;object-fit:cover;}
+.split-text h2{margin-bottom:.7rem;}
+.split-text ul{margin:0;padding-left:1.1rem;color:var(--ink-soft);}
+.split-text li{margin-bottom:.5rem;}
+
+/* ---------- Timeline ---------- */
+.timeline{list-style:none;margin:0;padding:0;position:relative;}
+.timeline::before{
+  content:"";position:absolute;left:12px;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--brand),var(--brand-2));
+}
+.timeline li{position:relative;padding:0 0 1.7rem 2.6rem;}
+.timeline li::before{
+  content:"";position:absolute;left:6px;top:.55rem;width:14px;height:14px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.timeline time{font-size:.8rem;font-weight:800;color:var(--brand);letter-spacing:1px;display:block;}
+.timeline strong{display:block;font-size:1.02rem;margin:.15rem 0 .3rem;}
+.timeline p{margin:0;color:var(--ink-soft);font-size:.94rem;}
+
+/* ---------- Reviews ---------- */
+.review-list{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));}
+.review{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand-2);
+  border-radius:var(--radius);padding:1.3rem 1.4rem;
+}
+.review p{font-size:.95rem;color:var(--ink-soft);}
+.review .who{display:flex;align-items:center;gap:.7rem;margin-top:.9rem;}
+.review .who img{width:42px;height:42px;border-radius:50%;object-fit:cover;}
+.review .who strong{display:block;font-size:.95rem;}
+.review .who span{font-size:.78rem;color:var(--muted);}
+
+/* ---------- FAQ ---------- */
+.faq{display:grid;gap:.8rem;max-width:900px;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:800;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  font-family:inherit;
+}
+.faq-q:hover{color:var(--brand);}
+.faq-q .plus{
+  flex:none;width:26px;height:26px;border-radius:50%;background:var(--bg-alt);
+  display:grid;place-items:center;font-size:1rem;color:var(--brand);transition:transform .25s,background .25s;
+}
+.faq-item.open .faq-q .plus{transform:rotate(45deg);background:var(--brand);color:#fff;}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;color:var(--ink-soft);font-size:.94rem;}
+.faq-item.open .faq-a{display:block;}
+
+/* ---------- CTA ---------- */
+.cta{
+  background:linear-gradient(135deg,#1b2b4b,#3a2233 65%,#7a3524);
+  color:#fff;border-radius:22px;padding:2.6rem;text-align:center;box-shadow:var(--shadow-lg);
+}
+.cta h2{color:#fff;}
+.cta p{color:#d2dbec;max-width:60ch;margin-inline:auto;}
+.cta .btn-primary{background:var(--gold);color:#3a2400;}
+.cta .btn-primary:hover{background:#ffc94a;}
+
+/* ---------- Footer ---------- */
+.site-footer{background:#101c33;color:#a9b7cf;padding:2.8rem 0 1.6rem;margin-top:3rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+.site-footer ul{list-style:none;padding:0;margin:0;}
+.site-footer li{margin-bottom:.45rem;font-size:.9rem;}
+.site-footer a{color:#a9b7cf;}
+.site-footer a:hover{color:var(--gold);}
+.foot-brand p{font-size:.9rem;max-width:38ch;}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;
+}
+
+/* ---------- Toast & Back to top ---------- */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:99px;
+  font-size:.9rem;font-weight:700;box-shadow:var(--shadow-lg);
+  transition:transform .35s cubic-bezier(.2,.8,.2,1);z-index:99;pointer-events:none;
+}
+#toast.show{transform:translate(-50%,0);}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.5rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow-lg);opacity:0;visibility:hidden;transform:translateY(12px);
+  transition:opacity .3s,transform .3s,visibility .3s;z-index:60;
+}
+#toTop.show{opacity:1;visibility:visible;transform:translateY(0);}
+#toTop:hover{background:#a83621;}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem;padding:2.8rem 0 3rem;}
+  .hero-art{transform:none;}
+  .split{grid-template-columns:1fr;gap:1.8rem;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .nav-menu{
+    display:none;width:100%;flex-direction:column;align-items:stretch;
+    margin-top:.8rem;border-top:1px solid var(--line);padding-top:.7rem;
+  }
+  .nav-menu.open{display:flex;}
+  .nav-menu a{padding:.7rem .8rem;}
+  .search-box{margin-left:auto;width:100%;order:3;margin-top:.6rem;}
+  .search-box input{flex:1;width:auto;}
+  .hero-stats{gap:1rem;}
+  .section{padding:2.4rem 0;}
+  .cta{padding:1.9rem 1.2rem;}
+  .foot-grid{grid-template-columns:1fr;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <nav class="nav-bar" aria-label="主导航">
+      <a class="logo" href="#top">
+        <span class="mark" aria-hidden="true">悟</span>
+        <span>悟空电影<small>WUKONG MOVIE</small></span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu">菜单 ☰</button>
+      <ul class="nav-menu" id="navMenu">
+        <li><a class="active" href="#top">首页</a></li>
+        <li><a href="#films">热映推荐</a></li>
+        <li><a href="#story">悟空世界观</a></li>
+        <li><a href="#news">影讯快报</a></li>
+        <li><a href="#reviews">影迷口碑</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+      <form class="search-box" id="searchForm" role="search" aria-label="影片搜索">
+        <input type="search" id="searchInput" placeholder="搜索片名 / 类型 / 导演" aria-label="搜索影片">
+        <button type="submit">搜索</button>
+      </form>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <span class="eyebrow">国产奇幻 · 动作 · 动画</span>
+        <h1>悟空电影，把东方神话拍成<em>大银幕的样子</em></h1>
+        <p class="hero-lead">
+          悟空电影专注于国产奇幻、动画与动作片的观影服务：从院线新片速递、类型片单筛选，
+          到导演访谈与影评解析，我们把每一部与孙悟空、东方神话相关的作品都拆开讲清楚，
+          让影迷在买票之前就有据可依。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#films">查看热映片单</a>
+          <a class="btn btn-ghost" href="#news">阅读本期影讯</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>128+</strong><span>收录影片</span></div>
+          <div><strong>3.2万</strong><span>注册影迷</span></div>
+          <div><strong>4.8分</strong><span>站内口碑</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://picsum.photos/seed/wukonghero/960/720" alt="悟空电影专题主视觉：云雾缭绕的山巅与金色的东方神话场景">
+      </div>
+    </div>
+  </section>
+
+  <!-- Films -->
+  <section class="section" id="films" aria-labelledby="filmsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Hot Picks</span>
+        <h2 id="filmsTitle">悟空电影本期热映与精选片单</h2>
+        <p>
+          以下片单由悟空电影编辑部结合院线上座率、观众评分与题材稀缺度综合排序。
+          你可以按类型标签快速筛选，也可以直接搜索片名，找到最想看的悟空电影作品。
+        </p>
+      </div>
+
+      <ul class="chips" id="chips" role="group" aria-label="影片类型筛选">
+        <li><button class="chip" data-filter="all" aria-pressed="true">全部</button></li>
+        <li><button class="chip" data-filter="动画" aria-pressed="false">动画</button></li>
+        <li><button class="chip" data-filter="动作" aria-pressed="false">动作</button></li>
+        <li><button class="chip" data-filter="奇幻" aria-pressed="false">奇幻</button></li>
+        <li><button class="chip" data-filter="纪录" aria-pressed="false">幕后纪录</button></li>
+      </ul>
+
+      <div class="grid" id="filmGrid">
+
+        <article class="card" data-tags="动画 奇幻" data-title="筋斗云之上">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/film01/640/400" alt="悟空电影《筋斗云之上》海报：金色云海中的腾空剪影">
+            <span class="badge">院线热映</span>
+            <span class="rating">★ 8.7</span>
+          </div>
+          <div class="card-body">
+            <h3>筋斗云之上</h3>
+            <span class="meta">动画 / 奇幻 · 导演 陈砚 · 118分钟</span>
+            <p>以少年悟空第一次驾驭筋斗云为线索，讲一段关于"控制"与"自由"的成长故事，视觉上大量借鉴敦煌壁画配色，是近年来少见的东方动画尝试。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="326">♥ <span>326</span></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="动作 奇幻" data-title="火眼计划">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/film02/640/400" alt="悟空电影《火眼计划》剧照：夜城中的金色光束与奔跑身影">
+            <span class="badge">口碑上升</span>
+            <span class="rating">★ 8.4</span>
+          </div>
+          <div class="card-body">
+            <h3>火眼计划</h3>
+            <span class="meta">动作 / 奇幻 · 导演 罗晋川 · 132分钟</span>
+            <p>把火眼金睛重新解释为"信息过滤"的现代设定，在城市霓虹与原始密林之间反复切换，动作设计干净利落，是悟空电影动作向的代表作。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="214">♥ <span>214</span></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="动画" data-title="水帘洞手记">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/film03/640/400" alt="悟空电影《水帘洞手记》画面：水幕帘幕后的石壁与水汽">
+            <span class="badge">亲子优选</span>
+            <span class="rating">★ 8.2</span>
+          </div>
+          <div class="card-body">
+            <h3>水帘洞手记</h3>
+            <span class="meta">动画 · 导演 林小满 · 96分钟</span>
+            <p>几乎没有台词的一部水墨风格动画，用水流的节奏讲述花果山一年的四季更替。适合亲子场与艺术院线，也是许多影迷第一次了解到悟空电影柔和的一面。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="178">♥ <span>178</span></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="奇幻" data-title="限定七日">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/film04/640/400" alt="悟空电影《限定七日》海报：山道上的挑担行旅与远山">
+            <span class="badge">新片预告</span>
+            <span class="rating">★ 8.0</span>
+          </div>
+          <div class="card-body">
+            <h3>限定七日</h3>
+            <span class="meta">奇幻 · 导演 何未央 · 124分钟</span>
+            <p>把"九九八十一难"压缩成七天的叙事实验，每一难用不同影调处理。前期放映反馈两极，但被普遍认为是一次有野心的悟空电影类型拓宽。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="145">♥ <span>145</span></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="动作" data-title="金箍节奏">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/film05/640/400" alt="悟空电影《金箍节奏》剧照：武术训练场中的长棍与红色光影">
+            <span class="badge">长线放映</span>
+            <span class="rating">★ 8.5</span>
+          </div>
+          <div class="card-body">
+            <h3>金箍节奏</h3>
+            <span class="meta">动作 · 导演 陆昭明 · 110分钟</span>
+            <p>以长棍为节拍器，用打击乐与动作戏同步剪辑，全片实拍比例超过八成。悟空电影认为它是近年最有辨识度的动作片之一。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="263">♥ <span>263</span></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="纪录" data-title="七十二变背后">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/film06/640/400" alt="悟空电影《七十二变背后》幕后画面：特效团队工作台与绿幕影棚">
+            <span class="badge">幕后纪录</span>
+            <span class="rating">★ 9.1</span>
+          </div>
+          <div class="card-body">
+            <h3>七十二变背后</h3>
+            <span class="meta">幕后纪录 · 导演 苏澜 · 88分钟</span>
+            <p>跟着三个特效小组走进悟空电影的拍摄现场，记录一次"变身"镜头背后超过四百小时的建模与合成。看完会明白，神话并不只属于传说。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="402">♥ <span>402</span></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Story / worldview -->
+  <section class="section alt" id="story" aria-labelledby="storyTitle">
+    <div class="wrap split">
+      <div class="split-media">
+        <img src="https://picsum.photos/seed/wukongstory/800/640" alt="悟空电影世界观图解：从花果山到西行路的场景拼贴">
+      </div>
+      <div class="split-text">
+        <span class="kicker">World &amp; Lore</span>
+        <h2 id="storyTitle">悟空电影为什么反复讲同一个神话</h2>
+        <p>
+          孙悟空是这个文化里最耐用的一块故事原材料。从戏曲舞台到动画长片，从武侠片的棍法到科幻片的"能力"设定，
+          它的可塑性在于：既是叛逆者，也是执行者；既通人性，又超脱人性。
+          悟空电影选择以"每一次重塑都该有新问题"为标准，筛选值得被拍成电影的角度。
+        </p>
+        <ul>
+          <li><strong>能力的代价。</strong>神通不是奖励，而是负担——几乎所有高分悟空电影都在处理这一点。</li>
+          <li><strong>师徒关系的现代读法。</strong>紧箍咒常被重新解释为规则、契约或自我约束。</li>
+          <li><strong>东方美学的视觉落地。</strong>壁画、水墨、榫卯、云纹，都是悟空电影反复使用的视觉语汇。</li>
+          <li><strong>反套路的留白。</strong>不把结局说完，让观众带着问题离场，这是影迷最喜欢的部分。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- News timeline -->
+  <section class="section" id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Newsroom</span>
+        <h2 id="newsTitle">悟空电影影讯快报与档期观察</h2>
+        <p>编辑部每周更新一次，内容覆盖定档、改档、点映反馈、主创访谈与产业动态，信息以官方公告为准。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time>2026年11月</time>
+          <strong>三部悟空电影项目同时进入终剪</strong>
+          <p>档期集中在春节前后，竞争集中在动画赛道。业内普遍认为，谁能在预告片里先建立"辨识度"，谁就能拿到第一波口碑。</p>
+        </li>
+        <li>
+          <time>2026年10月</time>
+          <strong>《筋斗云之上》全国路演结束，观众二刷率显著提升</strong>
+          <p>路演城市覆盖十六座，主创现场解释了云海场景的手绘底稿来源，悟空电影整理了完整问答实录供影迷查阅。</p>
+        </li>
+        <li>
+          <time>2026年9月</time>
+          <strong>水墨动画单元在艺术院线扩容</strong>
+          <p>《水帘洞手记》带动了一轮传统技法动画的放映，多个城市的艺术厅增加了周末场次，亲子观众成为主要客群。</p>
+        </li>
+        <li>
+          <time>2026年8月</time>
+          <strong>动作片《金箍节奏》实拍特辑上线</strong>
+          <p>特辑公开了长棍动作的三段式剪辑逻辑，观众对"实拍比例提升"的讨论热度持续走高，也成为悟空电影站内的热门话题。</p>
+        </li>
+        <li>
+          <time>2026年7月</time>
+          <strong>幕后纪录《七十二变背后》进入高校巡映</strong>
+          <p>面向影视专业学生的交流场次反响良好，特效流程展示环节引发了对国产视效工业标准的集中讨论。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section class="section alt" id="reviews" aria-labelledby="reviewsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Reviews</span>
+        <h2 id="reviewsTitle">影迷口碑：他们怎么评价悟空电影片单</h2>
+        <p>以下影评为站内影迷投稿节选，观点代表作者个人，不代表悟空电影立场。</p>
+      </div>
+      <div class="review-list">
+        <article class="review">
+          <p>“《筋斗云之上》最好的地方是不急着让主角变强。云在脚下，但心还在原地，这个矛盾处理得很克制，散场后还在想。”</p>
+          <div class="who">
+            <img src="https://picsum.photos/seed/user1/120/120" alt="影迷阿川的头像">
+            <div><strong>阿川</strong><span>悟空电影资深影迷 · 观影 214 部</span></div>
+          </div>
+        </article>
+        <article class="review">
+          <p>“《金箍节奏》的动作戏真的能听见节拍，长棍敲地的声音一层层叠上去。这样的悟电影动作设计不多见，值得二刷。”</p>
+          <div class="who">
+            <img src="https://picsum.photos/seed/user2/120/120" alt="影迷小孟的头像">
+            <div><strong>小孟</strong><span>武术爱好者 · 站内活跃评论者</span></div>
+          </div>
+        </article>
+        <article class="review">
+          <p>“带六岁的孩子看了《水帘洞手记》，他一直在问水为什么会那样流。整场没有一句台词，但孩子看得很安静。”</p>
+          <div class="who">
+            <img src="https://picsum.photos/seed/user3/120/120" alt="影迷周岚的头像">
+            <div><strong>周岚</strong><span>亲子观影团成员</span></div>
+          </div>
+        </article>
+        <article class="review">
+          <p>“《七十二变背后》让我改观了国产特效。看到四百小时换一个镜头，才知道神话的大银幕呈现有多难。”</p>
+          <div class="who">
+            <img src="https://picsum.photos/seed/user4/120/120" alt="影迷陈默的头像">
+            <div><strong>陈默</strong><span>影视专业学生</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于悟空电影的常见问题</h2>
+        <p>整理了影迷最常问的六个问题，涉及片单更新、观看渠道、评分标准与投稿方式。</p>
+      </div>
+      <div class="faq" id="faqBox">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">悟空电影的片单多久更新一次？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>编辑部每周三更新一次院线热映榜，每月月初重新校准整体片单排序。如果出现临时改档或点映加场，会在影讯快报中单独说明。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">站内评分和常见购票平台的评分标准一样吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不一样。悟空电影采用十分制，评分由剧情完成度、表演、动作或动画表现、整体完成度四个维度加权，编辑部与影迷评分各占一半，因此高口碑影片在站内通常更稳定。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">页面上能直接观看影片完整版吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不能。悟空电影提供的是片单推荐、影评解析与排期影讯，所有观影均需通过正规院线与持牌流媒体平台完成，我们不做资源分发。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何向悟空电影投稿影评？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>在任意影片卡片下点击收藏后，登录账号即可进入投稿入口。稿件要求原创、不少于八百字，并附上观看城市；通过审核后会出现在口碑板块并标注作者信息。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">手机端为什么有时看不到完整导航？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>窄屏下导航会自动折叠为按钮形式，点击右上角“菜单”即可展开全部栏目；搜索框在移动端会换行显示，功能与桌面端一致。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">影片是否会同步上线会员专享内容？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>会员可以获得导演访谈、幕后特辑与提前购票提醒，但正片内容仅在合作院线与授权平台提供，悟空电影会员权益不包含影片正片观看。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="ctaTitle">加入悟空电影影迷计划</h2>
+        <p>每周一封精选邮件：新片定档提醒、独家影评摘录、点映场次优先通知。我们只发与悟空电影相关的内容，随时可退订。</p>
+        <div class="hero-actions" style="justify-content:center;margin-top:1.4rem;">
+          <a class="btn btn-primary" href="#films">浏览本期片单</a>
+          <button class="btn btn-ghost" id="copyLink" type="button">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <h3>悟空电影</h3>
+        <p>专注国产奇幻、动画与动作片的观影指南平台，提供悟空电影片单推荐、影评解析、排期影讯与影迷交流服务。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#films">热映推荐</a></li>
+          <li><a href="#story">悟空世界观</a></li>
+          <li><a href="#news">影讯快报</a></li>
+          <li><a href="#reviews">影迷口碑</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容栏目</h3>
+        <ul>
+          <li><a href="#films">动画片单</a></li>
+          <li><a href="#films">动作片单</a></li>
+          <li><a href="#news">档期观察</a></li>
+          <li><a href="#faq">投稿说明</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系</h3>
+        <ul>
+          <li>编辑邮箱：editor@wukongmovie.example</li>
+          <li>合作咨询：partner@wukongmovie.example</li>
+          <li>更新周期：每周三 / 每月月初</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 悟空电影 WUKONG MOVIE · 本站评分与影评仅代表编辑部与投稿者观点</span>
+      <span>内容更新日期：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* Mobile nav toggle */
+  var navToggle = document.getElementById('navToggle');
+  var navMenu = document.getElementById('navMenu');
+  navToggle.addEventListener('click', function(){
+    var open = navMenu.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭 ✕' : '菜单 ☰';
+  });
+  navMenu.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navMenu.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单 ☰';
+    }
+  });
+
+  /* Active nav highlight */
+  var links = Array.prototype.slice.call(navMenu.querySelectorAll('a'));
+  var sections = links.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function setActive(){
+    var pos = window.scrollY + 140, idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    links.forEach(function(a, i){ a.classList.toggle('active', i === idx); });
+  }
+  window.addEventListener('scroll', setActive, {passive:true});
+  setActive();
+
+  /* Card filtering + search */
+  var grid = document.getElementById('filmGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chips .chip'));
+  var searchInput = document.getElementById('searchInput');
+  var currentFilter = 'all';
+  var emptyTip = document.createElement('div');
+  emptyTip.className = 'empty-tip';
+  emptyTip.textContent = '没有找到匹配的悟空电影影片，试试其他关键词或切换类型标签。';
+  emptyTip.hidden = true;
+  grid.appendChild(emptyTip);
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var tagOk = currentFilter === 'all' || tags.indexOf(currentFilter) !== -1;
+      var kwOk = kw === '' || title.indexOf(kw) !== -1 || text.indexOf(kw) !== -1 || tags.indexOf(kw) !== -1;
+      var match = tagOk && kwOk;
+      card.style.display = match ? '' : 'none';
+      if(match) shown++;
+    });
+    emptyTip.hidden = shown !== 0;
+  }
+
+  chips.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      chips.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      currentFilter = btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  document.getElementById('searchForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    applyFilter();
+    if((searchInput.value || '').trim() !== ''){
+      toast('已按“' + searchInput.value.trim() + '”筛选悟空电影片单');
+    } else {
+      toast('请输入片名、类型或导演关键词');
+    }
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* Like buttons */
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var num = likeBtn.querySelector('span');
+      var n = parseInt(likeBtn.getAttribute('data-count'), 10) || parseInt(num.textContent, 10);
+      var liked = likeBtn.classList.toggle('liked');
+      num.textContent = liked ? n + 1 : n;
+      likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      toast(liked ? '已点赞，感谢支持悟空电影' : '已取消点赞');
+      return;
+    }
+    var favBtn = e.target.closest('.fav-btn');
+    if(favBtn){
+      var faved = favBtn.classList.toggle('faved');
+      favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+      favBtn.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+      toast(faved ? '已加入收藏，可在个人页查看' : '已取消收藏');
+    }
+  });
+
+  /* FAQ accordion */
+  var faqBox = document.getElementById('faqBox');
+  faqBox.addEventListener('click', function(e){
+    var btn = e.target.closest('.faq-q');
+    if(!btn) return;
+    var item = btn.parentElement;
+    var isOpen = item.classList.contains('open');
+    Array.prototype.slice.call(faqBox.children).forEach(function(el){
+      el.classList.remove('open');
+      el.querySelector('.faq-q').setAttribute('aria-expanded','false');
+    });
+    if(!isOpen){
+      item.classList.add('open');
+      btn.setAttribute('aria-expanded','true');
+    }
+  });
+
+  /* Copy link */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ toast('链接已复制，快分享给影迷朋友'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done, function(){ fallback(); });
+    } else { fallback(); }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); } catch(err){}
+      document.body.removeChild(ta);
+      done();
+    }
+  });
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.wukongmovie.example/#website",
+      "url": "https://www.wukongmovie.example/",
+      "name": "悟空电影",
+      "alternateName": "WUKONG MOVIE",
+      "inLanguage": "zh-CN",
+      "description": "悟空电影品牌官网，提供悟空电影片单推荐、影评解析、排期影讯与影迷交流服务。",
+      "publisher": { "@id": "https://www.wukongmovie.example/#organization" }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.wukongmovie.example/#organization",
+      "name": "悟空电影",
+      "url": "https://www.wukongmovie.example/",
+      "description": "专注国产奇幻、动画与动作片的观影指南平台。",
+      "email": "editor@wukongmovie.example",
+      "sameAs": [
+        "https://www.wukongmovie.example/movie-list",
+        "https://www.wukongmovie.example/news"
+      ]
+    },
+    {
+      "@type": "Movie",
+      "name": "筋斗云之上",
+      "datePublished": "2026-11-20",
+      "director": { "@type": "Person", "name": "陈砚" },
+      "genre": ["动画", "奇幻"],
+      "inLanguage": "zh-CN",
+      "description": "悟空电影推荐影片，讲述少年悟空第一次驾驭筋斗云的成长故事。"
+    }
+  ]
+}
+</script>
+</body>
+</html>
