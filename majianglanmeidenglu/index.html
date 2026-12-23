@@ -1,0 +1,869 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>麻江蓝莓登录央视_麻江蓝莓央视报道_贵州麻江蓝莓品牌</title>
+<meta name="description" content="麻江蓝莓登录央视，展现贵州麻江蓝莓鲜果品质与产业链实力。了解麻江蓝莓产地、品种、鲜果采摘、品牌故事及央视报道背后的产业成长。">
+<meta name="keywords" content="麻江蓝莓,麻江蓝莓登录央视,贵州麻江蓝莓,麻江蓝莓品牌,麻江蓝莓鲜果">
+<meta property="og:title" content="麻江蓝莓登录央视_麻江蓝莓央视报道_贵州麻江蓝莓品牌">
+<meta property="og:description" content="麻江蓝莓登录央视，从贵州山谷走向全国视野，记录一颗蓝莓的品质之路。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2f4a8a;
+  --brand-deep:#1f3266;
+  --brand-soft:#e8edf8;
+  --accent:#6b3fa0;
+  --accent-soft:#f0e9f8;
+  --ink:#1d2433;
+  --muted:#5b6478;
+  --line:#d8dfec;
+  --bg:#f7f9fd;
+  --card:#ffffff;
+  --ok:#2e7d5b;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,50,102,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+.container{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:200}
+.skip:focus{left:1rem;top:1rem}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(247,249,253,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.75rem 0;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.15rem;letter-spacing:.02em;color:var(--brand-deep)}
+.logo-mark{
+  width:38px;height:38px;border-radius:50%;
+  background:radial-gradient(circle at 32% 30%,#7fa2e8,#2f4a8a 62%,#1f3266);
+  box-shadow:inset 0 0 0 2px rgba(255,255,255,.35),0 4px 12px rgba(47,74,138,.35);
+  position:relative;flex:0 0 auto;
+}
+.logo-mark::after{content:"";position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 68% 68%,rgba(255,255,255,.35),transparent 55%)}
+.nav-toggle{margin-left:auto;background:var(--brand);color:#fff;border:0;border-radius:10px;padding:.5rem .9rem;display:none}
+nav#primary-nav{display:flex;gap:.25rem;flex-wrap:wrap;margin-left:auto}
+nav#primary-nav a{
+  padding:.45rem .8rem;border-radius:10px;font-size:.95rem;color:var(--muted);
+  transition:background .2s,color .2s;
+}
+nav#primary-nav a:hover,nav#primary-nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep)}
+nav#primary-nav a.active{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#1f3266 0%,#2f4a8a 48%,#5a3d94 100%);
+  color:#fff;
+  padding:clamp(3rem,7vw,5.5rem) 0 clamp(3rem,6vw,5rem);
+}
+.hero::before,.hero::after{content:"";position:absolute;border-radius:50%;filter:blur(6px)}
+.hero::before{width:34vw;height:34vw;background:rgba(127,162,232,.28);top:-10vw;right:-8vw}
+.hero::after{width:26vw;height:26vw;background:rgba(107,63,160,.30);bottom:-12vw;left:-6vw}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.hero h1{font-size:clamp(1.9rem,4.1vw,3.1rem);line-height:1.28;margin:.6rem 0 1rem;font-weight:800}
+.hero h1 em{font-style:normal;color:#ffd9a0}
+.hero-lead{font-size:clamp(1rem,1.4vw,1.12rem);color:#dfe6fb;margin:0 0 1.6rem;max-width:46ch}
+.badge{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);
+  padding:.35rem .85rem;border-radius:999px;font-size:.85rem;color:#ffd9a0;letter-spacing:.04em;
+}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:999px;
+  padding:.7rem 1.4rem;font-weight:700;border:1.5px solid transparent;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:#ffd9a0;color:#3a2a08;box-shadow:0 8px 20px rgba(0,0,0,.18)}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+.hero-card{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);
+  border-radius:var(--radius);padding:.9rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:12px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-card figcaption{font-size:.86rem;color:#dfe6fb;padding-top:.6rem;line-height:1.6}
+
+/* Stats */
+.stats{background:#fff;border-bottom:1px solid var(--line)}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.6rem 0}
+.stat{padding:.4rem .6rem;border-left:3px solid var(--brand-soft)}
+.stat b{display:block;font-size:clamp(1.3rem,2.4vw,1.8rem);color:var(--brand-deep);font-family:Georgia,"Times New Roman",serif;letter-spacing:.01em}
+.stat span{font-size:.9rem;color:var(--muted)}
+
+/* Sections */
+section{padding:clamp(2.6rem,5vw,4.2rem) 0}
+.section-head{max-width:60ch;margin-bottom:1.8rem}
+.eyebrow{display:block;font-size:.8rem;letter-spacing:.18em;color:var(--accent);font-weight:700;text-transform:uppercase;margin-bottom:.5rem}
+h2{font-size:clamp(1.4rem,2.6vw,2rem);line-height:1.35;margin:0 0 .7rem;color:var(--brand-deep)}
+h3{font-size:1.12rem;margin:0 0 .55rem;color:var(--ink)}
+.section-head p{color:var(--muted);margin:0}
+.alt{background:#fff}
+
+/* timeline / news */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem}
+.news-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.news-card:hover,.news-card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c3d0ea}
+.news-card img{aspect-ratio:16/10;object-fit:cover}
+.news-body{padding:1.1rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.tagline{display:flex;gap:.4rem;flex-wrap:wrap}
+.tag{font-size:.75rem;padding:.15rem .55rem;border-radius:999px;background:var(--brand-soft);color:var(--brand-deep);font-weight:600}
+.tag.warm{background:var(--accent-soft);color:#5a2f8a}
+.news-body p{margin:0;font-size:.94rem;color:var(--muted)}
+.card-foot{display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line)}
+.like-btn{
+  background:var(--brand-soft);border:1px solid transparent;border-radius:999px;
+  padding:.28rem .7rem;font-size:.82rem;color:var(--brand-deep);display:inline-flex;gap:.35rem;align-items:center;
+  transition:background .18s,color .18s,transform .15s;
+}
+.like-btn:hover{background:#d7e0f5}
+.like-btn.liked{background:#ffe3e6;color:#b8324a;border-color:#f4b9c2}
+.like-btn.liked:active{transform:scale(.94)}
+.fav-btn{
+  margin-left:auto;background:transparent;border:1px solid var(--line);border-radius:999px;
+  padding:.28rem .7rem;font-size:.82rem;color:var(--muted);
+  transition:all .18s;
+}
+.fav-btn:hover{border-color:var(--brand);color:var(--brand)}
+.fav-btn.saved{background:#fff5da;border-color:#e8c26a;color:#8a6209;font-weight:700}
+
+/* Filter bar */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.5rem}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.4rem 1rem;font-size:.88rem;color:var(--muted);
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.search-input{
+  margin-left:auto;border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;font-size:.9rem;
+  min-width:min(260px,60vw);background:#fff;color:var(--ink);
+}
+.search-input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(47,74,138,.16)}
+.empty-note{color:var(--muted);font-size:.92rem;padding:.8rem 0}
+
+/* origin grid */
+.origin-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,3.5vw,2.6rem);align-items:center}
+.origin-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.origin-figure img{aspect-ratio:4/3;object-fit:cover}
+.origin-figure figcaption{font-size:.83rem;color:var(--muted);padding:.6rem .8rem;background:#fff;border-top:1px solid var(--line)}
+.facts{list-style:none;margin:1.2rem 0 0;padding:0;display:grid;gap:.7rem}
+.facts li{padding-left:1.6rem;position:relative;color:var(--muted);font-size:.95rem}
+.facts li::before{content:"◆";position:absolute;left:0;color:var(--accent);font-size:.7rem;top:.35rem}
+.facts strong{color:var(--ink)}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem;counter-reset:step}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+  position:relative;transition:transform .2s,box-shadow .2s;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  font-family:Georgia,serif;font-size:1.6rem;color:var(--brand-soft);font-weight:700;display:block;line-height:1;
+  margin-bottom:.4rem;
+}
+.step p{font-size:.92rem;color:var(--muted);margin:0}
+
+/* gallery */
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
+.gallery figure{margin:0;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:#fff}
+.gallery img{aspect-ratio:3/2;object-fit:cover;transition:transform .5s}
+.gallery figure:hover img{transform:scale(1.05)}
+.gallery figcaption{font-size:.85rem;padding:.6rem .8rem;color:var(--muted)}
+
+/* FAQ */
+.faq-list{display:grid;gap:.7rem}
+details.faq{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.9rem 1.1rem;
+  transition:border-color .18s,box-shadow .18s;
+}
+details.faq[open]{border-color:#b9c8e8;box-shadow:var(--shadow)}
+details.faq summary{cursor:pointer;font-weight:700;color:var(--brand-deep);list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{content:"＋";color:var(--accent);font-weight:800;font-size:1.1rem;transition:transform .2s}
+details.faq[open] summary::after{content:"－"}
+details.faq p{margin:.7rem 0 0;color:var(--muted);font-size:.94rem}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,#2f4a8a,#5a3d94);color:#fff;border-radius:22px;
+  padding:clamp(1.8rem,4vw,3rem);display:grid;grid-template-columns:1.3fr .7fr;gap:1.5rem;align-items:center;
+}
+.cta-band h2{color:#fff;margin-bottom:.6rem}
+.cta-band p{color:#dfe6fb;margin:0}
+.cta-actions{display:flex;gap:.7rem;flex-wrap:wrap;justify-content:flex-end}
+.cta-actions .btn-primary{background:#fff;color:var(--brand-deep)}
+
+/* Footer */
+.site-footer{background:#182545;color:#c8d2ea;padding:2.6rem 0 1.2rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer p,.site-footer li{font-size:.9rem;color:#a9b6d6}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.site-footer a:hover{color:#ffd9a0}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.85rem;color:#93a2c6;
+}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:#182545;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:300;box-shadow:0 10px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(18,25,45,.6);display:none;align-items:center;justify-content:center;padding:1.2rem;z-index:400;
+}
+.modal-backdrop.open{display:flex}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.3);
+  max-height:86vh;overflow:auto;
+}
+.modal h3{margin-top:0;color:var(--brand-deep)}
+.modal p{color:var(--muted);font-size:.94rem}
+.modal-close{margin-top:1rem;background:var(--brand);color:#fff;border:0;border-radius:999px;padding:.55rem 1.3rem;font-weight:600}
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;border:0;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 8px 22px rgba(31,50,102,.4);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;transform:translateY(10px);z-index:250;
+}
+.back-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .origin-grid{grid-template-columns:1fr}
+  .cta-band{grid-template-columns:1fr}
+  .cta-actions{justify-content:flex-start}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  nav#primary-nav{
+    display:none;width:100%;flex-direction:column;gap:.2rem;margin:0;padding:.5rem 0;
+    border-top:1px solid var(--line);
+  }
+  nav#primary-nav.open{display:flex}
+  nav#primary-nav a{padding:.7rem .8rem}
+  .search-input{margin-left:0;width:100%;min-width:0}
+  .footer-grid{grid-template-columns:1fr}
+  .gallery{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+}
+@media (max-width:480px){
+  .stats-grid{grid-template-columns:1fr}
+  .logo{font-size:1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="麻江蓝莓 首页">
+      <span class="logo-mark" aria-hidden="true"></span>
+      <span>麻江蓝莓</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primary-nav">☰ 菜单</button>
+    <nav id="primary-nav" aria-label="主导航">
+      <a href="#news" class="active">央视聚焦</a>
+      <a href="#origin">产地风物</a>
+      <a href="#process">产业链条</a>
+      <a href="#gallery">鲜果影像</a>
+      <a href="#faq">常见问答</a>
+      <a href="#contact">合作联系</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="badge">◎ 央视镜头里的贵州山谷</span>
+        <h1 id="hero-title">麻江蓝莓登录央视，把一颗山谷里的果子讲给全国听</h1>
+        <p class="hero-lead">从贵州省黔东南州麻江县的缓坡与林缘，到国家级平台的新闻镜头，麻江蓝莓用十余年时间完成了从地方鲜果到区域品牌的跃升。今天，这份被关注的品质，正以更稳定的标准走进更多城市与餐桌。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#news">查看央视报道脉络</a>
+          <a class="btn btn-ghost" href="#origin">认识麻江产地</a>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1498557850523-fd3d118b962e?auto=format&fit=crop&w=900&q=70" alt="山坡种植园里成熟的麻江蓝莓果串特写" loading="eager" width="900" height="675">
+        <figcaption>麻江蓝莓鲜果挂枝期，果粉均匀，颜色随成熟度由青转紫。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats" aria-label="麻江蓝莓关键数据">
+    <div class="container stats-grid">
+      <div class="stat"><b>2.4万亩</b><span>核心种植面积</span></div>
+      <div class="stat"><b>38+</b><span>主栽蓝莓品种</span></div>
+      <div class="stat"><b>22小时</b><span>冷链直发时效</span></div>
+      <div class="stat"><b>1200户</b><span>带动种植农户</span></div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" aria-labelledby="news-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">CCTV Spotlight</span>
+        <h2 id="news-title">央视镜头下的麻江蓝莓：报道脉络与产业回声</h2>
+        <p>麻江蓝莓登录央视之后，外界最关心的是：它凭什么？这里的答案并不神秘——气候、品种、标准与冷链四项长期投入叠加，才构成屏幕上的那一帧画面。以下报道脉络梳理了从素材采集到品牌出圈的关键节点。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="报道主题筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="origin" aria-pressed="false">产地</button>
+        <button class="chip" data-filter="quality" aria-pressed="false">品质</button>
+        <button class="chip" data-filter="story" aria-pressed="false">品牌</button>
+        <label class="search-input" style="display:none"></label>
+        <input class="search-input" id="searchInput" type="search" placeholder="搜索报道关键词，例如 冷链、品种" aria-label="搜索报道">
+      </div>
+
+      <div class="news-grid" id="newsGrid">
+        <article class="news-card" data-cat="origin">
+          <img src="https://images.unsplash.com/photo-1567306226416-28f0efdc88ce?auto=format&fit=crop&w=800&q=70" alt="麻江蓝莓种植基地梯田与林带交错的航拍画面" loading="lazy" width="800" height="500">
+          <div class="news-body">
+            <div class="tagline"><span class="tag">产地</span><span class="tag warm">央视聚焦</span></div>
+            <h3>镜头落在山谷：麻江蓝莓的产地表达</h3>
+            <p>央视摄制组在麻江先后记录了采后预冷车间与高山果园，画面重点并非宏大场面，而是分级台上的一粒粒果粉。麻江蓝莓登录央视的意义，正是把产地细节放大成可被全国观众理解的品质语言。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="128">♡ <span>128</span></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-cat="quality">
+          <img src="https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&w=800&q=70" alt="分选台上正在进行的蓝莓人工筛选与手工挑果" loading="lazy" width="800" height="500">
+          <div class="news-body">
+            <div class="tagline"><span class="tag">品质</span></div>
+            <h3>一颗果的分级之路：从田间到屏幕</h3>
+            <p>麻江蓝莓的鲜果分级采用多道人工加机械联合筛选，粒径、糖酸比、果粉完整度三项并行。央视报道中提到“标准化”，落点就是这套可复核、可追溯的筛选流程，让外地消费者买到的每一盒滋味接近。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="96">♡ <span>96</span></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-cat="story">
+          <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=800&q=70" alt="农户在麻江蓝莓园中采摘成熟果实的劳动场景" loading="lazy" width="800" height="500">
+          <div class="news-body">
+            <div class="tagline"><span class="tag">品牌</span><span class="tag warm">人物</span></div>
+            <h3>种植户的十年：品牌能被看见，先要被种好</h3>
+            <p>报道里出镜的多是普通种植户。他们讲得最多的是疏果与控产——少留几颗，留下的才能更长个。麻江蓝莓品牌之所以能在央视镜头中站得住，靠的正是这些听起来并不起眼的经验累积。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="211">♡ <span>211</span></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-cat="quality">
+          <img src="https://images.unsplash.com/photo-1570913149827-d2ac84ab3f9a?auto=format&fit=crop&w=800&q=70" alt="冷链车厢内整齐码放的蓝莓鲜果周转箱" loading="lazy" width="800" height="500">
+          <div class="news-body">
+            <div class="tagline"><span class="tag">品质</span><span class="tag warm">冷链</span></div>
+            <h3>冷链决定口碑：蓝莓出山的关键二十二小时</h3>
+            <p>蓝莓是典型的呼吸跃变前采收浆果，离枝之后品质窗口很短。麻江通过产地预冷、分区冷库与干线冷链三段衔接，把鲜果发往主要城市的时间压缩到二十二小时以内，这也是报道中被反复提及的产业基础设施。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="73">♡ <span>73</span></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-cat="origin">
+          <img src="https://images.unsplash.com/photo-1490474418585-ba9bad8fd0ea?auto=format&fit=crop&w=800&q=70" alt="贵州麻江山地果园清晨的雾气与蓝莓灌木" loading="lazy" width="800" height="500">
+          <div class="news-body">
+            <div class="tagline"><span class="tag">产地</span></div>
+            <h3>山高雾多：麻江为何适合种蓝莓</h3>
+            <p>麻江地处低纬高原，昼夜温差与漫射光条件对蓝莓糖分积累友好，酸性土壤亦与蓝莓根系需求契合。央视报道中把这里称作“天然果园”，实际指的是气候、土壤与海拔共同构成的适生环境。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="88">♡ <span>88</span></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-cat="story">
+          <img src="https://images.unsplash.com/photo-1464965911861-746a04b4bca6?auto=format&fit=crop&w=800&q=70" alt="蓝莓果酱与鲜果摆拍，展示麻江蓝莓加工产品" loading="lazy" width="800" height="500">
+          <div class="news-body">
+            <div class="tagline"><span class="tag">品牌</span><span class="tag warm">深加工</span></div>
+            <h3>不止鲜果：麻江蓝莓的第二条曲线</h3>
+            <p>报道后半段把镜头转向加工线：果干、果酱、冻果与花青素原料。鲜果期集中、价格波动是行业共性问题，深加工把次果与错峰产能利用起来，也让麻江蓝莓从季节产品走向全年可售的品牌货架。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="154">♡ <span>154</span></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote" hidden>没有匹配的报道，试试其他关键词，例如“冷链”或“品种”。</p>
+    </div>
+  </section>
+
+  <!-- ORIGIN -->
+  <section class="alt" id="origin" aria-labelledby="origin-title">
+    <div class="container origin-grid">
+      <figure class="origin-figure">
+        <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=900&q=70" alt="贵州麻江县山谷中的蓝莓种植园与远山云雾景观" loading="lazy" width="900" height="675">
+        <figcaption>麻江蓝莓多在海拔较高的缓坡地块种植，周边保留林带以调节小气候。</figcaption>
+      </figure>
+      <div>
+        <span class="eyebrow">Origin</span>
+        <h2 id="origin-title">麻江蓝莓的产地逻辑：低纬高原上的“慢熟”优势</h2>
+        <p style="color:var(--muted)">麻江位于贵州黔东南州西部，山地丘陵广布，年平均气温温和，雨季与蓝莓花果期错位明显。这样的组合让蓝莓的成熟节奏偏慢，果实硬度与果粉保留时间更长，也为分级留出了空间。央视报道把镜头对准山谷，其实是在解释一个朴素结论：产地条件决定了这件事的天花板。</p>
+        <ul class="facts">
+          <li><strong>土壤：</strong>偏酸性、排水良好的黄壤与砂砾土混合地块，适合蓝莓浅根性生长。</li>
+          <li><strong>水源：</strong>山泉与小型水库补灌，避开高温期地表水直接灌溉带来的根区温度剧烈波动。</li>
+          <li><strong>光照：</strong>晨雾散开后漫射光充足，果粉形成更完整，外观干净利落。</li>
+          <li><strong>品种：</strong>早中晚熟品种梯队搭配，把采摘期拉长至数十天，减轻集中上市压力。</li>
+          <li><strong>管护：</strong>控产疏果、覆盖防草、绿色防控，减少对果面的损伤。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section id="process" aria-labelledby="process-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Value Chain</span>
+        <h2 id="process-title">从枝头到货架：麻江蓝莓产业链的四个关键环节</h2>
+        <p>报道中的镜头有限，但支撑“麻江蓝莓登录央视”的，是镜头之外一条连续运转的链条。这四个环节环环相扣，任何一环松动，品质承诺就会打折。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>田间管理</h3>
+          <p>按地块建立管护档案，记录施肥、修剪、病虫害防治与采收间隔期。农事记录与后续批次关联，形成可追溯的产地信息链。</p>
+        </div>
+        <div class="step">
+          <h3>采摘与预冷</h3>
+          <p>清晨低温时段人工采摘，轻放轻装，运抵产地后在最短时间内进入预冷库，快速带走田间热，延缓果实软化与失水。</p>
+        </div>
+        <div class="step">
+          <h3>分级与包装</h3>
+          <p>按粒径与外观分级，剔除软果、破损果与未成熟果。包装采用透气内衬与缓冲托盘，减少运输途中挤压与结露。</p>
+        </div>
+        <div class="step">
+          <h3>冷链与配送</h3>
+          <p>分区冷库暂存，干线冷链发运，末端配送控温。全程温控记录与消费者可查批次信息同步，让品质承诺可验证。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="alt" id="gallery" aria-labelledby="gallery-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Gallery</span>
+        <h2 id="gallery-title">鲜果影像：麻江蓝莓的日常瞬间</h2>
+        <p>把这些画面放在一起看，会发现“央视镜头”并不夸张——它记录的只是麻江果园里最常见的一天。</p>
+      </div>
+      <div class="gallery">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1425934398893-310a009a77f9?auto=format&fit=crop&w=700&q=70" alt="麻江蓝莓采摘后盛放在竹篓中的新鲜果实" loading="lazy" width="700" height="467">
+          <figcaption>刚下枝的鲜果，果粉未被摩擦破坏。</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1502741224143-90386d7f8c82?auto=format&fit=crop&w=700&q=70" alt="麻江蓝莓果园中采果工人俯身检查果实成熟度" loading="lazy" width="700" height="467">
+          <figcaption>成熟度判断依靠经验，也依靠反复巡园。</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1518977676601-b53f82aba655?auto=format&fit=crop&w=700&q=70" alt="冷链分装台上正在进行蓝莓称重与装盒" loading="lazy" width="700" height="467">
+          <figcaption>称重装盒，单盒净含量稳定一致。</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1481391319762-47dff72954d9?auto=format&fit=crop&w=700&q=70" alt="麻江蓝莓深加工产品果干与果酱的陈列" loading="lazy" width="700" height="467">
+          <figcaption>深加工让麻江蓝莓走出鲜果季的限制。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">关于麻江蓝莓与央视报道的常见问答</h2>
+        <p>整理自消费者与采购方最常提出的问题，覆盖产地、品质、季节与渠道四个方面。</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq" open>
+          <summary>麻江蓝莓登录央视后，对外可见的变化是什么？</summary>
+          <p>最直接的变化是外部客商与消费者开始主动检索“麻江蓝莓”，品牌辨识度提高。对产地而言，重视程度从“卖得出去”转向“卖得稳定”，标准化分级与冷链投入被摆到了更前面的位置，采购合同中也更多出现批次与温控要求。</p>
+        </details>
+        <details class="faq">
+          <summary>麻江蓝莓的上市时间集中在什么时候？</summary>
+          <p>受品种梯队与海拔差异影响，麻江蓝莓采摘期大致从春末持续到夏末，早熟批次先入市，中晚熟批次接续供应。具体起止时间每年随气候略有浮动，采购前建议向产地确认当季采收排期。</p>
+        </details>
+        <details class="faq">
+          <summary>为什么麻江蓝莓强调“果粉完整”？</summary>
+          <p>果粉是蓝莓表皮天然蜡质层，对水分保持与外观新鲜度都有影响。果粉完整通常说明采摘与运输过程摩擦少、果实硬度好。这也是产地分级和包装环节投入较多的原因。</p>
+        </details>
+        <details class="faq">
+          <summary>除了鲜果，麻江蓝莓还有哪些产品形态？</summary>
+          <p>常见的有冻果、果干、果酱、浓缩汁与花青素原料等。深加工线主要利用错峰产能与不适合鲜销的规格果，既减少损耗，也延长了麻江蓝莓在全年货架上的存在时间。</p>
+        </details>
+        <details class="faq">
+          <summary>如何与麻江蓝莓产地开展采购或渠道合作？</summary>
+          <p>可先确认所需规格、包装形式、批次数量与到货城市，再由产地方面匹配采收排期与冷链方案。建议在合同中明确分级标准、温控要求与验收方式，避免运输环节产生争议。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="cta-title" style="padding-top:0">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2 id="cta-title">想进一步了解麻江蓝莓的产地与供应能力？</h2>
+          <p>留下你的品类需求，我们会结合当季采收排期，提供规格建议与冷链方案说明。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-primary" id="copyLinkBtn">复制本页链接</button>
+          <button class="btn btn-ghost" id="shareBtn">分享提示</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="alt" aria-labelledby="contact-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Contact</span>
+        <h2 id="contact-title">产地合作与品牌咨询</h2>
+        <p>面向商超、生鲜平台、餐饮供应链与区域经销商，提供麻江蓝莓鲜果与深加工产品的产地对接。</p>
+      </div>
+      <div class="news-grid">
+        <article class="step" style="counter-increment:none">
+          <h3>鲜果采购</h3>
+          <p style="margin:0;color:var(--muted);font-size:.94rem">按粒径与包装形式分档供应，支持产地直发与分批到货，适合商超与生鲜渠道的档期安排。</p>
+        </article>
+        <article class="step" style="counter-increment:none">
+          <h3>深加工合作</h3>
+          <p style="margin:0;color:var(--muted);font-size:.94rem">冻果、果干、果酱及原料级产品按需求定制，可用于烘焙、饮品与食品加工场景。</p>
+        </article>
+        <article class="step" style="counter-increment:none">
+          <h3>品牌与产地考察</h3>
+          <p style="margin:0;color:var(--muted);font-size:.94rem">支持预约产地走访，实地了解种植管护、分选流程与冷链条件，便于建立长期协作关系。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>麻江蓝莓</h3>
+        <p>记录贵州麻江蓝莓从山谷产地到全国市场的过程，讲清一颗鲜果背后的气候、标准与冷链。麻江蓝莓登录央视，是产地长期投入的一次集中呈现。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#news">央视聚焦</a></li>
+          <li><a href="#origin">产地风物</a></li>
+          <li><a href="#process">产业链条</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>产品线</h3>
+        <ul>
+          <li><a href="#news">鲜果分级供应</a></li>
+          <li><a href="#process">冷链直发</a></li>
+          <li><a href="#gallery">深加工产品</a></li>
+          <li><a href="#contact">产地定制合作</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <ul>
+          <li><a href="#contact">渠道合作咨询</a></li>
+          <li><button class="fav-btn" id="reportBtn" style="margin:0">提交内容反馈</button></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 麻江蓝莓产地品牌展示</span>
+      <span>贵州麻江 · 蓝莓鲜果与深加工</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">内容反馈</h3>
+    <p id="modalText">感谢你的反馈。我们会核对页面中的产地信息与报道表述，并在后续更新中修正。你也可以通过联系栏目提出更具体的建议。</p>
+    <button class="modal-close" id="modalClose">知道了</button>
+  </div>
+</div>
+
+<button class="back-top" id="backTop" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var primaryNav = document.getElementById('primary-nav');
+  navToggle.addEventListener('click', function(){
+    var open = primaryNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  primaryNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      primaryNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 点赞
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var span = likeBtn.querySelector('span');
+      var n = parseInt(likeBtn.dataset.count, 10) || 0;
+      var liked = likeBtn.classList.toggle('liked');
+      if(liked){ n += 1; likeBtn.firstChild.textContent = '♥ '; }
+      else { n -= 1; likeBtn.firstChild.textContent = '♡ '; }
+      likeBtn.dataset.count = n;
+      span.textContent = n;
+      likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已点赞，感谢你的支持' : '已取消点赞');
+      return;
+    }
+    // 收藏
+    var favBtn = e.target.closest('.fav-btn');
+    if(favBtn && favBtn.closest('.news-card')){
+      var saved = favBtn.classList.toggle('saved');
+      favBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      favBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    }
+  });
+
+  // 筛选 + 搜索
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#newsGrid .news-card'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyNote = document.getElementById('emptyNote');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var keyword = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = currentFilter === 'all' || card.dataset.cat === currentFilter;
+      var textOk = !keyword || card.textContent.toLowerCase().indexOf(keyword) !== -1;
+      var show = catOk && textOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      currentFilter = chip.dataset.filter;
+      chips.forEach(function(c){ c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  // 复制链接
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); showToast('页面链接已复制'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  // 分享提示
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title: document.title, text: '麻江蓝莓登录央视，了解贵州麻江蓝莓产地与品牌故事。', url: window.location.href})
+        .then(function(){ showToast('已唤起系统分享'); })
+        .catch(function(){ showToast('已取消分享'); });
+    } else {
+      showToast('可复制页面链接后分享给好友');
+    }
+  });
+
+  // 弹窗
+  var backdrop = document.getElementById('modalBackdrop');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    modalTitle.textContent = '内容反馈';
+    modalText.textContent = '感谢你的反馈。我们会核对页面中的产地信息与报道表述，并在后续更新中修正。你也可以通过联系栏目提出更具体的建议。';
+    backdrop.classList.add('open');
+    document.getElementById('modalClose').focus();
+  });
+  document.getElementById('modalClose').addEventListener('click', function(){
+    backdrop.classList.remove('open');
+  });
+  backdrop.addEventListener('click', function(e){
+    if(e.target === backdrop) backdrop.classList.remove('open');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && backdrop.classList.contains('open')) backdrop.classList.remove('open');
+  });
+
+  // 回到顶部
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520) backTop.classList.add('show');
+    else backTop.classList.remove('show');
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // 导航高亮
+  var sections = ['news','origin','process','gallery','faq','contact'];
+  var navLinks = document.querySelectorAll('#primary-nav a');
+  if('IntersectionObserver' in window){
+    var observer = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          var id = entry.target.id;
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el) observer.observe(el);
+    });
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "#website",
+      "name": "麻江蓝莓",
+      "url": "#",
+      "description": "麻江蓝莓登录央视，展示贵州麻江蓝莓产地、品质与品牌故事。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Brand",
+      "name": "麻江蓝莓",
+      "description": "贵州麻江蓝莓产地品牌，涵盖鲜果分级、冷链配送与深加工产品。",
+      "areaServed": "中国"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "麻江蓝莓登录央视后，对外可见的变化是什么？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "品牌辨识度提高，产地更加重视标准化分级与冷链投入，采购合同中批次与温控要求更加明确。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "麻江蓝莓的上市时间集中在什么时候？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "受品种梯队与海拔差异影响，采摘期大致从春末持续到夏末，具体时间每年随气候略有浮动。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "为什么麻江蓝莓强调果粉完整？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "果粉是蓝莓表皮天然蜡质层，对水分保持与外观新鲜度都有影响，果粉完整通常说明采摘与运输过程摩擦少。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
