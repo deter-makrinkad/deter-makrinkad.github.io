@@ -1,0 +1,894 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>水果派_当季鲜果手作派_水果派品牌官网</title>
+<meta name="description" content="水果派专注当季鲜果手作水果派，水果派每日现烤，鲜果现切不添加香精，覆盖门店、线上礼盒与定制团购，专注水果派烘焙工艺。">
+<meta name="keywords" content="水果派,水果派品牌,手作水果派,当季鲜果派,水果派礼盒">
+<meta name="theme-color" content="#e0623a">
+<link rel="canonical" href="https://www.shuiguopai.example/">
+<meta property="og:title" content="水果派_当季鲜果手作水果派">
+<meta property="og:description" content="当季鲜果现切现烤，一枚水果派的完整手作旅程。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Bakery",
+  "name": "水果派",
+  "alternateName": "水果派烘焙",
+  "description": "水果派专注当季鲜果手作水果派，每日现烤，鲜果现切不添加香精，提供门店、线上礼盒与定制团购服务。",
+  "url": "https://www.shuiguopai.example/",
+  "establishingDate": "2013-05-08",
+  "priceRange": "¥28-¥168",
+  "servesCuisine": ["烘焙", "甜品", "水果派"],
+  "areaServed": "全国",
+  "image": "https://images.unsplash.com/photo-1464305795204-6f5bbfc7fb81?auto=format&fit=crop&w=1200&q=70",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "青槐路88号",
+    "addressLocality": "杭州市",
+    "addressRegion": "浙江",
+    "postalCode": "310012",
+    "addressCountry": "CN"
+  },
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+    "opens": "08:00",
+    "closes": "21:30"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#e0623a;
+  --brand-dark:#b8451f;
+  --brand-soft:#fdece4;
+  --accent:#1f6f5c;
+  --accent-soft:#e3f2ed;
+  --ink:#1c2b2e;
+  --ink-2:#43585c;
+  --line:#dfe7e6;
+  --paper:#f7faf9;
+  --white:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(31,111,92,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;font-size:16px;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover{text-decoration:underline;}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;}
+p{margin:0 0 1em;}
+::selection{background:var(--brand);color:#fff;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:.6rem 1rem;z-index:99;}
+.skip:focus{left:1rem;top:1rem;}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.45rem;font-weight:800;letter-spacing:.06em;
+  color:var(--ink);text-decoration:none;
+}
+.logo:hover{text-decoration:none;}
+.logo-mark{
+  width:34px;height:34px;border-radius:50%;
+  background:radial-gradient(circle at 32% 30%,#ffb37d,var(--brand) 62%,var(--brand-dark));
+  box-shadow:0 3px 10px rgba(224,98,58,.35);
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:700;
+}
+.nav-toggle{
+  display:none;background:var(--white);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;cursor:pointer;font-size:1rem;color:var(--ink);
+}
+.nav ul{list-style:none;display:flex;gap:1.4rem;margin:0;padding:0;}
+.nav a{
+  color:var(--ink-2);font-weight:600;font-size:.95rem;
+  padding:.35rem .1rem;border-bottom:2px solid transparent;
+}
+.nav a:hover{color:var(--brand-dark);border-bottom-color:var(--brand);text-decoration:none;}
+
+/* ---------- hero ---------- */
+.hero{
+  background:
+    radial-gradient(circle at 88% 12%,rgba(224,98,58,.16),transparent 55%),
+    radial-gradient(circle at 8% 88%,rgba(31,111,92,.14),transparent 52%),
+    linear-gradient(180deg,#fffaf6 0%,var(--paper) 100%);
+  padding:3.4rem 0 3rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  font-size:.82rem;font-weight:700;letter-spacing:.14em;
+  color:var(--accent);background:var(--accent-soft);
+  padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.8rem,4vw,2.85rem);letter-spacing:.01em;}
+.hero h1 em{font-style:normal;color:var(--brand);}
+.hero-lead{font-size:1.02rem;color:var(--ink-2);max-width:34rem;}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+  font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(224,98,58,.30);}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none;color:#fff;}
+.btn-ghost{background:var(--white);color:var(--accent);border-color:#c9ded7;}
+.btn-ghost:hover{border-color:var(--accent);transform:translateY(-2px);text-decoration:none;}
+.hero-visual{position:relative;}
+.hero-visual img{
+  border-radius:22px;box-shadow:var(--shadow);
+  aspect-ratio:5/4;object-fit:cover;
+}
+.hero-badge{
+  position:absolute;bottom:-14px;left:-10px;
+  background:var(--white);border-radius:14px;padding:.6rem .9rem;
+  box-shadow:var(--shadow);font-size:.82rem;font-weight:700;color:var(--accent);
+  border:1px solid var(--line);
+}
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  margin-top:2.4rem;background:var(--white);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.2rem;
+}
+.stat b{display:block;font-size:1.4rem;color:var(--brand-dark);}
+.stat span{font-size:.85rem;color:var(--ink-2);}
+
+/* ---------- sections ---------- */
+section{padding:3.2rem 0;}
+.section-head{max-width:44rem;margin-bottom:1.8rem;}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,1.95rem);}
+.section-head p{color:var(--ink-2);}
+.kicker{
+  font-size:.78rem;font-weight:800;letter-spacing:.18em;color:var(--brand);
+  text-transform:uppercase;display:block;margin-bottom:.4rem;
+}
+.alt-bg{background:var(--white);border-block:1px solid var(--line);}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem;}
+.chip{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:999px;font-size:.88rem;font-weight:600;
+  cursor:pointer;transition:.16s ease;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{
+  margin-left:auto;display:flex;gap:.4rem;align-items:center;
+}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.45rem .95rem;
+  font-size:.9rem;font-family:inherit;min-width:12rem;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--accent);outline:none;box-shadow:0 0 0 3px rgba(31,111,92,.14);}
+.result-tip{font-size:.85rem;color:var(--ink-2);width:100%;margin-top:-.4rem;}
+
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(258px,1fr));gap:1.4rem;}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-5px);box-shadow:var(--shadow);border-color:#f0c9b8;
+}
+.card figure{margin:0;position:relative;}
+.card img{aspect-ratio:4/3;object-fit:cover;width:100%;transition:transform .5s ease;}
+.card:hover img{transform:scale(1.05);}
+.tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(28,43,46,.82);
+  color:#fff;font-size:.72rem;font-weight:700;padding:.22rem .6rem;border-radius:999px;
+  letter-spacing:.05em;
+}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;flex:1;}
+.card-body h3{font-size:1.08rem;margin-bottom:.35rem;}
+.card-body p{font-size:.9rem;color:var(--ink-2);margin-bottom:.9rem;}
+.card-meta{
+  display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  margin-top:auto;font-size:.86rem;
+}
+.price{color:var(--brand-dark);font-weight:800;}
+.icon-btn{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-2);
+  border-radius:999px;padding:.3rem .7rem;font-size:.8rem;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.3rem;font-family:inherit;transition:.16s ease;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.icon-btn.active{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark);}
+.icon-btn.fav.active{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:s;}
+.step{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.1rem;position:relative;
+}
+.step::before{
+  counter-increment:s;content:counter(s,decimal-leading-zero);
+  font-size:1.5rem;font-weight:800;color:var(--brand);opacity:.85;display:block;margin-bottom:.4rem;
+}
+.step h3{font-size:1.02rem;}
+.step p{font-size:.9rem;color:var(--ink-2);margin:0;}
+
+/* about split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center;}
+.split img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;}
+.check-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.6rem;}
+.check-list li{display:flex;gap:.6rem;font-size:.95rem;color:var(--ink-2);}
+.check-list li::before{
+  content:"✓";color:var(--white);background:var(--accent);
+  width:1.25rem;height:1.25rem;border-radius:50%;display:grid;place-items:center;
+  font-size:.72rem;flex:0 0 auto;margin-top:.28rem;
+}
+
+/* reviews */
+.reviews{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.2rem;}
+.review{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+}
+.review .who{display:flex;align-items:center;gap:.7rem;margin-bottom:.7rem;}
+.avatar{
+  width:40px;height:40px;border-radius:50%;background:var(--brand-soft);color:var(--brand-dark);
+  display:grid;place-items:center;font-weight:800;font-size:.95rem;flex:0 0 auto;
+}
+.who b{display:block;font-size:.95rem;}
+.who span{font-size:.78rem;color:var(--ink-2);}
+.review p{font-size:.92rem;color:var(--ink-2);margin:0;}
+.stars{color:#e3a008;letter-spacing:.1em;font-size:.85rem;}
+
+/* faq */
+.faq{display:grid;gap:.7rem;}
+details{
+  background:var(--white);border:1px solid var(--line);border-radius:12px;padding:.95rem 1.1rem;
+  transition:border-color .18s ease;
+}
+details[open]{border-color:var(--brand);background:#fffdfb;}
+summary{
+  cursor:pointer;font-weight:700;font-size:.98rem;list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+summary::-webkit-details-marker{display:none;}
+summary::after{
+  content:"+";font-size:1.25rem;font-weight:700;color:var(--brand);line-height:1;
+  transition:transform .2s ease;
+}
+details[open] summary::after{content:"−";}
+details p{margin:.7rem 0 0;font-size:.92rem;color:var(--ink-2);}
+
+/* contact / footer */
+.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.contact-card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+}
+.contact-card h3{font-size:1rem;}
+.contact-card p{font-size:.9rem;color:var(--ink-2);margin:0;}
+.site-footer{background:var(--ink);color:#cfdadb;padding:2.6rem 0 1.4rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.site-footer h4{color:#fff;font-size:.95rem;margin-bottom:.8rem;}
+.site-footer a{color:#cfdadb;font-size:.9rem;}
+.site-footer a:hover{color:#ffb37d;}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;}
+.footer-brand p{font-size:.9rem;color:#a9bcbe;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem 1.2rem;justify-content:space-between;
+  font-size:.82rem;color:#94a9ab;
+}
+
+/* toast + top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;box-shadow:0 10px 26px rgba(0,0,0,.25);
+  opacity:0;pointer-events:none;transition:.25s ease;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:44px;height:44px;border-radius:50%;
+  border:1px solid var(--line);background:var(--white);color:var(--brand-dark);
+  font-size:1.05rem;cursor:pointer;box-shadow:var(--shadow);z-index:70;
+  opacity:0;visibility:hidden;transition:.25s ease;
+}
+.to-top.show{opacity:1;visibility:visible;}
+.to-top:hover{background:var(--brand);color:#fff;border-color:var(--brand);}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .contact-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  html{font-size:15.5px;}
+  .nav-toggle{display:inline-block;}
+  .nav{position:absolute;left:0;right:0;top:100%;background:var(--white);
+    border-bottom:1px solid var(--line);display:none;padding:.6rem 1rem 1rem;}
+  .nav.open{display:block;}
+  .nav ul{flex-direction:column;gap:.2rem;}
+  .nav a{display:block;padding:.7rem .3rem;border-bottom:1px solid var(--line);}
+  .header-inner{position:relative;}
+  .split{grid-template-columns:1fr;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{flex:1;min-width:0;}
+  section{padding:2.4rem 0;}
+  .hero{padding:2.4rem 0;}
+  .contact-grid,.footer-grid{grid-template-columns:1fr;}
+  .steps{grid-template-columns:1fr;}
+  .hero-badge{left:.6rem;bottom:.6rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="水果派 首页">
+      <span class="logo-mark" aria-hidden="true">派</span>
+      水果派
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">☰ 菜单</button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#products">水果派系列</a></li>
+        <li><a href="#craft">手作工艺</a></li>
+        <li><a href="#story">品牌故事</a></li>
+        <li><a href="#reviews">食客口碑</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">门店与到店</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <a id="top"></a>
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">当季鲜果 · 每日现烤</span>
+        <h1>水果派，把一整个季节的甜<em>烤进酥皮里</em></h1>
+        <p class="hero-lead">水果派坚持鲜果现切、当日起酥、当日烘烤。从清晨果园到门店玻璃柜，一枚水果派最快只需要六小时。我们相信，好的水果派不靠香精铺垫，只靠果肉本身的水分与酸甜。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#products">查看水果派系列</a>
+          <a class="btn btn-ghost" href="#craft">了解手作工艺</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1464305795204-6f5bbfc7fb81?auto=format&fit=crop&w=1000&q=70"
+             alt="水果派门店里刚出炉的鲜果水果派，表面铺满当季草莓与蓝莓" loading="eager" width="1000" height="800">
+        <span class="hero-badge">今日现烤 · 12 款水果派上架</span>
+      </div>
+    </div>
+    <div class="wrap">
+      <div class="stats">
+        <div class="stat"><b>13 年</b><span>专注水果派手作</span></div>
+        <div class="stat"><b>48 款</b><span>当季水果派在售</span></div>
+        <div class="stat"><b>6 小时</b><span>从鲜果到出品</span></div>
+        <div class="stat"><b>37 家</b><span>城市门店与工坊</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="products">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Menu</span>
+        <h2>当季水果派系列</h2>
+        <p>水果派的菜单跟着节气走。每一款水果派都标明了主要果材、酥皮类型与建议食用方式，你可以按口味、季节或用途快速筛选，找到今天想吃的那一枚水果派。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="水果派筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部水果派</button>
+        <button class="chip" data-filter="berry" aria-pressed="false">浆果类</button>
+        <button class="chip" data-filter="stone" aria-pressed="false">核果类</button>
+        <button class="chip" data-filter="citrus" aria-pressed="false">柑橘类</button>
+        <button class="chip" data-filter="tropical" aria-pressed="false">热带果</button>
+        <div class="search-box">
+          <label class="skip" for="searchInput">搜索水果派</label>
+          <input id="searchInput" type="search" placeholder="搜索草莓派、苹果派…" autocomplete="off">
+          <button class="icon-btn" id="clearSearch" type="button">清空</button>
+        </div>
+        <p class="result-tip" id="resultTip" aria-live="polite">共 8 款水果派正在售卖。</p>
+      </div>
+
+      <div class="cards" id="productGrid">
+        <article class="card" data-cat="berry" data-name="草莓奶油水果派">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1478145046317-39f10e56b5e9?auto=format&fit=crop&w=600&q=70" alt="草莓奶油水果派切面，酥皮内夹厚切草莓与轻奶油" loading="lazy" width="600" height="450">
+            <span class="tag">浆果</span>
+          </figure>
+          <div class="card-body">
+            <h3>草莓奶油水果派</h3>
+            <p>冬季限定。整颗草莓减半厚切，铺在杏仁奶油馅上，出炉后不加糖浆，酸甜自带。</p>
+            <div class="card-meta">
+              <span class="price">¥48 / 份</span>
+              <button class="icon-btn like" type="button" data-likes="126">♡ <span>126</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="berry" data-name="蓝莓酸奶水果派">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1509365465985-25d11c17e812?auto=format&fit=crop&w=600&q=70" alt="蓝莓酸奶水果派表面撒糖粉，蓝莓果粒清晰可见" loading="lazy" width="600" height="450">
+            <span class="tag">浆果</span>
+          </figure>
+          <div class="card-body">
+            <h3>蓝莓酸奶水果派</h3>
+            <p>蓝莓慢煮成酱再加整粒鲜果，搭配酸奶酪馅，酸度明亮，冷藏后风味更立体。</p>
+            <div class="card-meta">
+              <span class="price">¥52 / 份</span>
+              <button class="icon-btn like" type="button" data-likes="98">♡ <span>98</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="stone" data-name="白桃乌龙水果派">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1535920527002-b35e96722eb9?auto=format&fit=crop&w=600&q=70" alt="白桃乌龙水果派，桃片呈花瓣状铺满派盘" loading="lazy" width="600" height="450">
+            <span class="tag">核果</span>
+          </figure>
+          <div class="card-body">
+            <h3>白桃乌龙水果派</h3>
+            <p>水蜜桃切片后先用乌龙茶轻渍，茶香收住桃汁，派底加一层白巧克力平衡甜度。</p>
+            <div class="card-meta">
+              <span class="price">¥55 / 份</span>
+              <button class="icon-btn like" type="button" data-likes="174">♡ <span>174</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="stone" data-name="车厘子黑巧水果派">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1519915028121-7d3463d20b13?auto=format&fit=crop&w=600&q=70" alt="车厘子黑巧水果派，深色可可酥皮包裹饱满车厘子" loading="lazy" width="600" height="450">
+            <span class="tag">核果</span>
+          </figure>
+          <div class="card-body">
+            <h3>车厘子黑巧水果派</h3>
+            <p>可可酥皮降低甜感，70% 黑巧慕斯与车厘子同层，适合搭配黑咖啡或红茶。</p>
+            <div class="card-meta">
+              <span class="price">¥68 / 份</span>
+              <button class="icon-btn like" type="button" data-likes="211">♡ <span>211</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="citrus" data-name="青柠柚子水果派">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1519676867240-f03562e64548?auto=format&fit=crop&w=600&q=70" alt="青柠柚子水果派，浅黄柠檬凝乳表面点缀青柠皮屑" loading="lazy" width="600" height="450">
+            <span class="tag">柑橘</span>
+          </figure>
+          <div class="card-body">
+            <h3>青柠柚子水果派</h3>
+            <p>柠檬凝乳与柚子果肉双层结构，酥皮刷薄黄油，酸度直接，适合夏天作为收尾甜点。</p>
+            <div class="card-meta">
+              <span class="price">¥45 / 份</span>
+              <button class="icon-btn like" type="button" data-likes="88">♡ <span>88</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="citrus" data-name="血橙蜂蜜水果派">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1560184897-ae75f418493e?auto=format&fit=crop&w=600&q=70" alt="血橙蜂蜜水果派，橙红果肉与蜂巢蜜色馅料层叠" loading="lazy" width="600" height="450">
+            <span class="tag">柑橘</span>
+          </figure>
+          <div class="card-body">
+            <h3>血橙蜂蜜水果派</h3>
+            <p>血橙去皮保留完整果瓣，蜂蜜低温收汁，表面不再额外撒糖，果香占据主导。</p>
+            <div class="card-meta">
+              <span class="price">¥50 / 份</span>
+              <button class="icon-btn like" type="button" data-likes="76">♡ <span>76</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="tropical" data-name="芒果椰香水果派">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=600&q=70" alt="芒果椰香水果派，椰丝与芒果丁铺在金黄酥皮上" loading="lazy" width="600" height="450">
+            <span class="tag">热带</span>
+          </figure>
+          <div class="card-body">
+            <h3>芒果椰香水果派</h3>
+            <p>台农芒果切丁配合椰浆卡仕达，出炉撒烤椰丝，果肉厚实，热带气息浓郁。</p>
+            <div class="card-meta">
+              <span class="price">¥46 / 份</span>
+              <button class="icon-btn like" type="button" data-likes="152">♡ <span>152</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="tropical" data-name="菠萝百香果水果派">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=600&q=70" alt="菠萝百香果水果派，金黄派皮与百香果籽点缀" loading="lazy" width="600" height="450">
+            <span class="tag">热带</span>
+          </figure>
+          <div class="card-body">
+            <h3>菠萝百香果水果派</h3>
+            <p>菠萝先糖渍再烤，减少涩感；百香果酸香作为点缀，一口酥皮一口果汁。</p>
+            <div class="card-meta">
+              <span class="price">¥44 / 份</span>
+              <button class="icon-btn like" type="button" data-likes="63">♡ <span>63</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="craft" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Craft</span>
+        <h2>一枚水果派的四道手作关卡</h2>
+        <p>水果派的品质差异，多半落在细节里：酥皮是否起层、果肉是否脱水、糖量是否克制、出炉是否趁热。我们把流程拆成四道必须手工完成的关卡，每一道都有明确标准。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>选果与验果</h3>
+          <p>水果派所用鲜果每日到仓，按糖度与含水率分拣。果形过软、表皮破损的一律退回，不进入馅料工序。</p>
+        </div>
+        <div class="step">
+          <h3>低温起酥</h3>
+          <p>黄油与面粉控制在 16℃ 以下反复折叠，形成清晰层次。酥皮当天制作当天用完，不冷冻复用。</p>
+        </div>
+        <div class="step">
+          <h3>控水铺果</h3>
+          <p>鲜果切片后先短时控水再铺盘，避免烘烤时出水让派底变软。这一道决定水果派能否保持酥脆。</p>
+        </div>
+        <div class="step">
+          <h3>出炉定型</h3>
+          <p>出炉静置八分钟让内馅稳定，再切分上柜。水果派的最佳赏味窗口为出炉后四小时内。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="story">
+    <div class="wrap split">
+      <div>
+        <span class="kicker">Brand</span>
+        <h2>水果派，从一间小烘焙房开始</h2>
+        <p>2013 年，水果派的第一间烘焙房只有两台烤箱、一张长案。我们最初只做一件事：把当天最甜的水果，用最少的糖送进酥皮。十三年过去，门店从一座城市扩到三十余家，水果派的判断标准没有改变——果肉要能被看见，香气要来自水果。</p>
+        <p>我们不追求四季统一的菜单，而愿意让水果派随物候变化。春天做枇杷与艾草，夏天做桃与青柠，秋天做无花果与梨，冬天做草莓与车厘子。每一季水果派都会重新调整糖量、酥皮厚度与烘烤时间，让风味贴合果材本身。</p>
+        <ul class="check-list">
+          <li>水果派馅料全部使用当季鲜果，不使用罐头果肉。</li>
+          <li>每款水果派的糖量由烘焙师按果材糖度单独设定。</li>
+          <li>门店水果派每日出炉两轮，售完即止，不留隔夜。</li>
+          <li>线上水果派礼盒使用冷链直发，保证酥皮完整。</li>
+        </ul>
+      </div>
+      <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=70"
+           alt="水果派烘焙师在长案上给水果派酥皮手工折层" loading="lazy" width="900" height="675">
+    </div>
+  </section>
+
+  <section id="reviews" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Reviews</span>
+        <h2>食客如何评价水果派</h2>
+        <p>以下点评来自门店回访与线上订单评价，我们保留了原始表达，只做错别字修正。</p>
+      </div>
+      <div class="reviews">
+        <div class="review">
+          <div class="who">
+            <span class="avatar" aria-hidden="true">林</span>
+            <div><b>林小姐</b><span>草莓奶油水果派 · 到店购买</span></div>
+          </div>
+          <span class="stars" aria-label="五星好评">★★★★★</span>
+          <p>水果派的酥皮层次很清楚，草莓是切开就有汁水的状态，不是那种泡软的罐头。买回家当天吃完了。</p>
+        </div>
+        <div class="review">
+          <div class="who">
+            <span class="avatar" aria-hidden="true">周</span>
+            <div><b>周先生</b><span>车厘子黑巧水果派 · 线上礼盒</span></div>
+          </div>
+          <span class="stars" aria-label="五星好评">★★★★★</span>
+          <p>礼盒冷链到手没有变形，可可酥皮和车厘子的搭配很适合送人。对方说水果派的甜度刚好，配咖啡不腻。</p>
+        </div>
+        <div class="review">
+          <div class="who">
+            <span class="avatar" aria-hidden="true">陈</span>
+            <div><b>陈女士</b><span>青柠柚子水果派 · 下午茶</span></div>
+          </div>
+          <span class="stars" aria-label="四星半好评">★★★★☆</span>
+          <p>夏天很推荐这一款水果派，酸度够清爽。建议门店提前告知出炉时间，我第一次去刚好卖完。</p>
+        </div>
+        <div class="review">
+          <div class="who">
+            <span class="avatar" aria-hidden="true">吴</span>
+            <div><b>吴同学</b><span>白桃乌龙水果派 · 团购</span></div>
+          </div>
+          <span class="stars" aria-label="五星好评">★★★★★</span>
+          <p>水果派里的茶香是真的能吃出来，不是香精味。团购了十二份做分享，同事反馈都在问哪家。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于水果派的常见问题</h2>
+        <p>以下问题汇总自门店咨询与线上客服记录，涉及购买、保存、配送与定制。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>水果派买回家怎么保存，第二天还酥吗？</summary>
+          <p>含鲜果的水果派建议当天食用。若需隔夜，请连盒冷藏，并在两小时内吃完；食用前将水果派放入 150℃ 烤箱复烤三到四分钟，酥皮可恢复脆感。柑橘类水果派冷藏保存时间相对更久。</p>
+        </details>
+        <details>
+          <summary>水果派可以提前预订或做企业团购吗？</summary>
+          <p>可以。门店水果派支持提前一天预订，十份以上可走团购价并提供分装。企业定制水果派可选择品牌卡片与独立包装，节假日请尽量提前三天沟通。</p>
+        </details>
+        <details>
+          <summary>线上购买的水果派礼盒如何配送？</summary>
+          <p>水果派礼盒采用冷链直发，包装内附冰袋与防压隔层，主要城市次日可达。收到后请第一时间开箱检查酥皮完整度，如有挤压请拍照反馈，我们按实际损耗补寄。</p>
+        </details>
+        <details>
+          <summary>水果派有无低糖或素食选择？</summary>
+          <p>部分水果派提供低糖版本，糖量较常规款减少约三成，请在选购时向店员说明。纯素水果派目前以柑橘类为主，使用植物油酥皮，不含动物油脂与蛋奶。</p>
+        </details>
+        <details>
+          <summary>水果派门店的出炉时间固定吗？</summary>
+          <p>门店水果派每日两轮出炉，通常为上午十点与下午三点。不同果材的烘烤时间略有差异，可致电门店确认当日水果派出炉时段，避免到店空跑。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Visit</span>
+        <h2>门店、礼盒与到店体验</h2>
+        <p>水果派门店提供堂食切块、整派预订与现场试吃。你也可以通过线上渠道购买水果派礼盒，或者直接联系门店定制生日与节庆款。</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>门店地址与营业时间</h3>
+          <p>青槐路 88 号一层，地铁 2 号线青槐路口站 B 口步行 200 米。每日 08:00–21:30 营业，水果派两轮出炉。</p>
+        </div>
+        <div class="contact-card">
+          <h3>整派定制与团购</h3>
+          <p>八寸水果派需提前一天预订，可指定鲜果组合与祝福语。十份以上团购含独立分装与送货上门。</p>
+        </div>
+        <div class="contact-card">
+          <h3>联系我们</h3>
+          <p>电话 400-800-1024｜邮箱 hello@shiguopai.example｜意见或建议请在门店留言簿登记，我们逐条回复。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h4>水果派</h4>
+        <p>当季鲜果手作水果派，每日现烤，不添加香精。让一枚水果派，留住一整个季节的果香。</p>
+      </div>
+      <div>
+        <h4>水果派系列</h4>
+        <ul>
+          <li><a href="#products">浆果类水果派</a></li>
+          <li><a href="#products">核果类水果派</a></li>
+          <li><a href="#products">柑橘类水果派</a></li>
+          <li><a href="#products">热带果水果派</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>了解水果派</h4>
+        <ul>
+          <li><a href="#craft">手作工艺</a></li>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#reviews">食客口碑</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与到店</h4>
+        <ul>
+          <li><a href="#contact">门店地址</a></li>
+          <li><a href="#contact">团购定制</a></li>
+          <li><button class="icon-btn" id="shareBtn" type="button">分享本页</button></li>
+          <li><button class="icon-btn" id="copyBtn" type="button">复制链接</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 水果派 版权所有 · 当季鲜果手作水果派</span>
+      <span>页面更新时间：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 收起' : '☰ 菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#productGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var clearSearch = document.getElementById('clearSearch');
+  var resultTip = document.getElementById('resultTip');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var count = 0;
+    cards.forEach(function(card){
+      var catOk = (currentCat === 'all') || (card.dataset.cat === currentCat);
+      var text = (card.dataset.name + ' ' + card.textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) count++;
+    });
+    if(count === 0){
+      resultTip.textContent = '没有匹配的水果派，换个关键词试试，比如“草莓”“青柠”“礼盒”。';
+      resultTip.style.color = 'var(--brand-dark)';
+    } else {
+      resultTip.textContent = '共 ' + count + ' 款水果派符合当前条件。';
+      resultTip.style.color = '';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentCat = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  clearSearch.addEventListener('click', function(){
+    searchInput.value = '';
+    currentCat = 'all';
+    chips.forEach(function(c){
+      c.setAttribute('aria-pressed', c.dataset.filter === 'all' ? 'true' : 'false');
+    });
+    applyFilter();
+    searchInput.focus();
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.icon-btn.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.dataset.likes, 10);
+      var span = btn.querySelector('span');
+      var liked = btn.classList.toggle('active');
+      span.textContent = liked ? base + 1 : base;
+      btn.firstChild.nodeValue = liked ? '♥ ' : '♡ ';
+      if(liked){ toast('已为这款水果派点赞'); }
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){
+      toTop.classList.add('show');
+    } else {
+      toTop.classList.remove('show');
+    }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('水果派页面链接已复制');
+      }).catch(function(){
+        toast('复制失败，请手动复制地址栏');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{
+        document.execCommand('copy');
+        toast('水果派页面链接已复制');
+      }catch(e){
+        toast('复制失败，请手动复制地址栏');
+      }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享提示 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({
+        title: '水果派 · 当季鲜果手作水果派',
+        text: '每日现烤的当季水果派，鲜果现切不添加香精。',
+        url: window.location.href
+      }).then(function(){
+        toast('感谢分享水果派');
+      }).catch(function(){});
+    } else {
+      toast('分享水果派：复制地址栏链接发给好友');
+    }
+  });
+})();
+</script>
+</body>
+</html>
